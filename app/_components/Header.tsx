@@ -5,7 +5,12 @@ import Link from "next/link";
 export default function Header() {
     return (
         <div className={styles.header}>
-            <div></div>
+            <nav className={styles.linkContainer}>
+                <Link href="/">КАТАЛОГ</Link>
+                <Link href="/">ПРО НАС</Link>
+                <Link href="/">КОНТАКТИ</Link>
+            </nav>
+
             <Link
                 href="/"
                 className={styles.logoWrapper}
@@ -18,7 +23,9 @@ export default function Header() {
                 />
             </Link>
 
-            <div></div>
+            <nav className={styles.linkContainer}>
+
+            </nav>
         </div>
     );
 }
